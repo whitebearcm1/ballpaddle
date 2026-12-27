@@ -1,5 +1,3 @@
-# ballpaddle
-A small game crafted for my classmate.
 # Ball Paddle
 
 A Python + Pygame game combining **breakout / brick-breaker**, **roguelike upgrades**, and **LAN 1v1 battle**, designed as a small multiplayer game for students.
