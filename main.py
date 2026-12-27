@@ -1,3 +1,4 @@
+from builtins import Exception
 import pygame
 import random
 import math
